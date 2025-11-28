@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Day1Review": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
